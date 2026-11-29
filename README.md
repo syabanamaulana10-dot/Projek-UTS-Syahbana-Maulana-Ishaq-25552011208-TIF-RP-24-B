@@ -20,7 +20,7 @@
 
 ### Halaman Login dan Sign In
 
-![Login](UTS%20Projek%201%20Web%20Perusahaan/Screenshoot%20Projek/Login.png)
+![Login](UTS%20Projek%201%20Web%20Perusahaan/Screenshoot%20Projek/LogIn.png)
 
 ![Sign In](UTS%20Projek%201%20Web%20Perusahaan/Screenshoot%20Projek/SignIn.png)
 
