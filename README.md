@@ -1,6 +1,6 @@
 # Projek-UTS-Syahbana-Maulana-Ishaq-25552011208-TIF-RP-24-B
-## Project 1 Web Perusahaan
-## Screenshot Project 1
+## Projek 1 Web Perusahaan
+## Screenshot Website
 ### Halaman Beranda
 
 ![Beranda A](UTS%20Projek%201%20Web%20Perusahaan/Screenshoot%20Projek/DesktopA.png)
